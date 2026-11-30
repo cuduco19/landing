@@ -3,77 +3,213 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
-        <title>EvanCru Studio Landing</title>
+        <title>EvanCru Studio — Build Modern Websites Faster</title>
         <meta name="description" content="Launch beautiful, responsive, and accessible websites without the headache. Templates, tools, and workflows by EvanCru Studio.">
+        <meta property="og:title" content="EvanCru Studio — Build Modern Websites Faster">
+        <meta property="og:description" content="Production-ready templates, accessible UI kits, and full-stack starter workflows built for speed.">
+        <meta property="og:type" content="website">
+        <meta name="twitter:card" content="summary_large_image">
         <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
-    
+
         <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
 
         <link rel="stylesheet" href="dist/styles/main.min.css">
-    </head> 
-    <body>                
+        <script type="module" src="dist/scripts/main.min.js"></script>
+    </head>
+    <body>
         <header class="site-header">
             <div class="container header-inner">
-                <div class="brand">EvanCru Studio</div>
-                <nav class="nav">
-                    <a href="#feature">Features</a>
-                    <a href="#contact">Contact</a>
+                <a href="#" class="brand">EvanCru Studio</a>
+                <nav class="nav" aria-label="Primary navigation">
+                    <a href="#features">Features</a>
+                    <a href="#learn">Workflows</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#signup" class="nav-cta">Get Started</a>
                 </nav>
             </div>
         </header>
+
         <main>
             <section class="hero">
                 <div class="container hero-grid">
                     <div class="hero-copy">
+                        <span class="eyebrow">WCAG AA Accessible &bull; Zero-Bloat Stack</span>
                         <h1>Build Modern Websites – Faster</h1>
-                        <p>Launch beautiful, responsive sites without the headache. Templates, tools, and workflow to get you going.</p>
+                        <p>Launch beautiful, responsive sites without the headache. Production templates, accessible components, and automated workflows to ship in hours.</p>
                         <div class="cta">
                             <a class="btn primary" href="#signup">Get Started</a>
-                            <a class="btn ghost" href="#learn">Learn more</a>
+                            <a class="btn ghost" href="#learn">Explore Workflows</a>
                         </div>
                     </div>
-                    <div class="hero-media" aria-hidden="true">
+                    <div class="hero-media">
                         <div class="mockup">
-                            <img 
-                                src="assets/images/gospel-with-legs.webp" 
-                                alt="Website template preview" 
-                                class="hero-graphic" 
-                                width="800" 
-                                height="436" 
+                            <img
+                                src="assets/images/gospel-with-legs.webp"
+                                alt="EvanCru Studio responsive website template preview"
+                                class="hero-graphic"
+                                width="800"
+                                height="436"
                                 fetchpriority="high"
                                 decoding="async"
                             >
                         </div>
-                    </div>  
+                    </div>
                 </div>
             </section>
+
             <section id="features" class="features container">
-                <h2>Features</h2>
+                <h2>Built for Speed and Clarity</h2>
                 <div class="cards">
-                    <div class="card">
+                    <article class="card">
                         <h3>Fast</h3>
-                        <p>Optimized templates and workflows.</p>
-                    </div>
-                    <div class="card">
+                        <p>Sub-second page loads with bundled ES6 modules, minified CSS, and zero heavy runtime frameworks.</p>
+                    </article>
+                    <article class="card">
                         <h3>Responsive</h3>
-                        <p>Works on phones, tablets, and desktops.</p>
-                    </div>
-                    <div class="card">
+                        <p>Fluid mobile-first CSS Grid and Flexbox layouts tested across phones, tablets, and wide desktops.</p>
+                    </article>
+                    <article class="card">
                         <h3>Accessible</h3>
-                        <p>Built with accessibility in mind.</p>
+                        <p>Semantic HTML5 landmarks, WCAG AA color contrast, keyboard focus rings, and screen-reader support.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="learn" class="workflows container">
+                <h2>Starter Workflows</h2>
+                <p class="section-lead">Pick a production-ready foundation and scaffold your next project in seconds.</p>
+
+                <div class="tab-bar" role="tablist" aria-label="Starter workflow templates">
+                    <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="starter">Static Landing Kit</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="fullstack">Full-Stack SaaS</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="portfolio">Portfolio Engine</button>
+                </div>
+
+                <div class="workflow-panel card" id="workflow-panel" role="tabpanel">
+                    <div class="workflow-info">
+                        <h3 id="workflow-title">Static Landing Kit</h3>
+                        <p id="workflow-desc">Semantic HTML5, modular CSS, esbuild asset pipeline, Netlify security headers, and Jest unit testing ready out of the box.</p>
+                        <ul id="workflow-bullets" class="workflow-bullets">
+                            <li>100/100 Lighthouse Performance &amp; Accessibility baseline</li>
+                            <li>Zero-runtime-dependency ES6 modular scripts</li>
+                            <li>Pre-configured GitHub Actions CI build &amp; test checks</li>
+                        </ul>
+                    </div>
+                    <div class="cli-box">
+                        <span class="cli-label">Quick Scaffold Command</span>
+                        <div class="cli-row">
+                            <code id="cli-command">npx create-evancru-app@latest my-landing --template static</code>
+                            <button type="button" class="btn ghost small-btn" id="copy-cli-btn">Copy</button>
+                        </div>
                     </div>
                 </div>
             </section>
+
+            <section id="pricing" class="pricing container">
+                <div class="pricing-header">
+                    <div>
+                        <h2>Simple, Transparent Pricing</h2>
+                        <p class="section-lead">Start free and upgrade only when your team needs custom workflows.</p>
+                    </div>
+                    <div class="billing-toggle" role="group" aria-label="Billing frequency">
+                        <button type="button" class="billing-btn active" data-billing="monthly" aria-pressed="true">Monthly</button>
+                        <button type="button" class="billing-btn" data-billing="annual" aria-pressed="false">Annual <span class="badge">Save 20%</span></button>
+                    </div>
+                </div>
+
+                <div class="cards pricing-cards">
+                    <article class="card pricing-card">
+                        <h3>Starter</h3>
+                        <p class="price"><span class="amount" data-monthly="0" data-annual="0">$0</span><span class="period">/mo</span></p>
+                        <p class="plan-desc">For solo builders launching personal sites and prototypes.</p>
+                        <ul class="plan-features">
+                            <li>3 responsive landing templates</li>
+                            <li>WCAG AA accessible CSS tokens</li>
+                            <li>MIT open-source license</li>
+                        </ul>
+                        <a href="#signup" class="btn ghost plan-cta" data-plan="Starter">Start Free</a>
+                    </article>
+
+                    <article class="card pricing-card featured">
+                        <span class="popular-tag">Most Popular</span>
+                        <h3>Pro Studio</h3>
+                        <p class="price"><span class="amount" data-monthly="19" data-annual="15">$19</span><span class="period">/mo</span></p>
+                        <p class="plan-desc">For freelancers and developers shipping client sites fast.</p>
+                        <ul class="plan-features">
+                            <li>All 15+ landing &amp; SaaS templates</li>
+                            <li>Full-stack .NET + PostgreSQL starters</li>
+                            <li>Automated CI/CD &amp; Lighthouse workflows</li>
+                        </ul>
+                        <a href="#signup" class="btn primary plan-cta" data-plan="Pro Studio">Choose Pro</a>
+                    </article>
+
+                    <article class="card pricing-card">
+                        <h3>Team</h3>
+                        <p class="price"><span class="amount" data-monthly="49" data-annual="39">$49</span><span class="period">/mo</span></p>
+                        <p class="plan-desc">For product teams standardizing design &amp; engineering.</p>
+                        <ul class="plan-features">
+                            <li>Shared component &amp; token libraries</li>
+                            <li>Priority architecture reviews</li>
+                            <li>Unlimited team seats</li>
+                        </ul>
+                        <a href="#signup" class="btn ghost plan-cta" data-plan="Team">Get Team Access</a>
+                    </article>
+                </div>
+            </section>
+
+            <section id="signup" class="signup container">
+                <div class="signup-box card">
+                    <div class="signup-copy">
+                        <h2>Get Early Access</h2>
+                        <p>Join builders receiving new templates, accessibility checklists, and full-stack starter kits.</p>
+                    </div>
+                    <form id="signup-form" class="signup-form" novalidate>
+                        <div class="signup-fields">
+                            <label class="sr-only" for="signup-email">Work or personal email</label>
+                            <input id="signup-email" type="email" placeholder="you@example.com" required>
+                            <label class="sr-only" for="signup-plan">Interested plan</label>
+                            <select id="signup-plan">
+                                <option value="Starter">Starter (Free)</option>
+                                <option value="Pro Studio" selected>Pro Studio</option>
+                                <option value="Team">Team</option>
+                            </select>
+                            <button type="submit" class="btn primary" id="signup-submit">Join Waitlist</button>
+                        </div>
+                        <p id="signup-status" class="signup-status" role="status" aria-live="polite" hidden></p>
+                    </form>
+                </div>
+            </section>
+
+            <section id="faq" class="faq container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Do I need a heavy JavaScript framework to use these templates?</summary>
+                        <p>No. Every template is built with semantic HTML5, modern CSS custom properties, and clean ES6 modules bundled via esbuild for near-instant load times.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Are the components keyboard and screen-reader accessible?</summary>
+                        <p>Yes. All interactive tabs, toggles, forms, and disclosures follow WCAG AA contrast ratios and include explicit ARIA attributes and visible keyboard focus outlines.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I connect these front ends to an ASP.NET Core or Node API?</summary>
+                        <p>Yes. The Full-Stack SaaS workflow includes pre-configured CORS, environment-based API origin switching, and REST client helpers.</p>
+                    </details>
+                </div>
+            </section>
+
             <section id="contact" class="contact container">
-                <h2>Contact</h2>
-                <p>Want to work with us? Email <a href="mailto:cuduco_19@hotmail.com">cuduco_19@hotmail.com</a></p>
+                <h2>Direct Contact</h2>
+                <p>Have a custom project or partnership inquiry? Email <a href="mailto:cuduco_19@hotmail.com">cuduco_19@hotmail.com</a></p>
             </section>
         </main>
+
         <footer class="site-footer">
             <div class="container">
-                <p>&copy; 2026 EvanCru Studio</p>
+                <p>&copy; 2026 EvanCru Studio &bull; Built by Eliot Cuduco</p>
             </div>
         </footer>
     </body>

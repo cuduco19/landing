@@ -244,3 +244,344 @@ body {
         font-size: 3rem; /* 🚀 OPTIMIZATION: More impactful hero header size for large displays */
     }
 }
+
+/* Accessibility & Focus Rings */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 2px;
+}
+
+.brand {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.nav a {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.95rem;
+}
+
+.nav a.nav-cta {
+    background: var(--accent);
+    color: #ffffff;
+    border-radius: 8px;
+    margin-left: 0.25rem;
+}
+
+.nav a.nav-cta:hover {
+    background: #025481;
+    color: #ffffff;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+    background: #e0f2fe;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+}
+
+.workflows h2,
+.pricing h2,
+.signup h2,
+.faq h2 {
+    font-size: 1.85rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.5rem;
+}
+
+.section-lead {
+    color: var(--muted);
+    margin: 0 0 1.25rem;
+    font-size: 1.05rem;
+}
+
+/* Workflows Tabs */
+.workflows,
+.pricing,
+.signup,
+.faq {
+    padding: 2rem 0;
+}
+
+.tab-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.tab-btn {
+    padding: 0.55rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: var(--text);
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+}
+
+.workflow-panel {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.workflow-bullets {
+    margin: 0.75rem 0 0;
+    padding-left: 1.25rem;
+    color: var(--muted);
+}
+
+.workflow-bullets li {
+    margin-bottom: 0.35rem;
+}
+
+.cli-box {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 1rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.cli-label {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+.cli-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.cli-row code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9rem;
+    color: #38bdf8;
+    word-break: break-all;
+}
+
+.small-btn {
+    padding: 0.4rem 0.85rem;
+    font-size: 0.875rem;
+    border-color: #64748b;
+    color: #f8fafc;
+    cursor: pointer;
+}
+
+/* Pricing */
+.pricing-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.billing-toggle {
+    display: inline-flex;
+    background: #e2e8f0;
+    padding: 0.25rem;
+    border-radius: 10px;
+    gap: 0.25rem;
+}
+
+.billing-btn {
+    border: none;
+    background: transparent;
+    padding: 0.45rem 0.85rem;
+    border-radius: 8px;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.billing-btn.active {
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(2, 6, 23, 0.08);
+}
+
+.badge {
+    font-size: 0.75rem;
+    background: #dcfce7;
+    color: #166534;
+    padding: 0.15rem 0.45rem;
+    border-radius: 999px;
+    margin-left: 0.25rem;
+}
+
+.pricing-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.pricing-card.featured {
+    border: 2px solid var(--accent);
+}
+
+.popular-tag {
+    align-self: flex-start;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: var(--accent);
+    color: #ffffff;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    margin-bottom: 0.5rem;
+}
+
+.price {
+    margin: 0.25rem 0 0.5rem;
+    color: var(--text) !important;
+}
+
+.price .amount {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.price .period {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.plan-features {
+    margin: 1rem 0 1.25rem;
+    padding-left: 1.25rem;
+    color: var(--muted);
+    flex: 1;
+}
+
+.plan-features li {
+    margin-bottom: 0.4rem;
+}
+
+/* Signup Form */
+.signup-box {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    align-items: center;
+    border: 1px solid rgba(3, 105, 161, 0.2);
+}
+
+.signup-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.signup-fields input,
+.signup-fields select {
+    padding: 0.65rem 0.85rem;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.signup-fields button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.signup-status {
+    margin: 0.65rem 0 0;
+    font-size: 0.925rem;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.signup-status.error {
+    color: #b91c1c;
+}
+
+/* FAQ */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.faq-item {
+    background: var(--card);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 4px 12px rgba(2, 6, 23, 0.04);
+}
+
+.faq-item summary {
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item p {
+    margin: 0.65rem 0 0;
+    color: var(--muted);
+}
+
+@media (min-width: 785px) {
+    .workflow-panel {
+        grid-template-columns: 1.3fr 1fr;
+        align-items: center;
+    }
+
+    .signup-box {
+        grid-template-columns: 1fr 1.2fr;
+    }
+
+    .signup-fields {
+        flex-direction: row;
+    }
+
+    .signup-fields input {
+        flex: 1;
+    }
+}
